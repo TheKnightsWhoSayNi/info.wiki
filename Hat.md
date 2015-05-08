@@ -53,7 +53,7 @@
 * https://www.coursera.org/course/genpython - Основы питона и немного Биоинформатики.
 * https://www.coursera.org/course/interactivepython1 - Основы питона на Английском часть 1.
 * https://www.coursera.org/course/interactivepython2 - Основы питона на Английском часть 2.
-* https://stepic.org/course/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-Python-67/ - Основы питона на русском.
+* [Stepic курс по python](https://stepic.org/course/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-Python-67/) - Основы питона на русском.
 * https://stepic.org/course/Python-for-Programmers-10 - Питон для тех кто решил перекатиться из другого языка. На Английском.
 
 ### Курсы на Udacity, использующие Python.
