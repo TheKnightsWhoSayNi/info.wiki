@@ -13,6 +13,7 @@
 ### FAQ
 1. С чего начать учить Питон? - http://habrahabr.ru/post/150302/
 2. 2.x или 3.x - Решать тебе, но 2.x официально перестаёт поддерживаться почти везде.
+3. Описание языка и стандартной библиотеки - https://docs.python.org
 
 ### Книги на русском:
 * Марк Лутц — Изучаем Python, 4-е издание.
@@ -63,4 +64,3 @@
 * [Programming Languages](https://www.udacity.com/course/programming-languages--cs262) Пишем лексический анализатор HTML и JS. Удивительно легко описываюстя КДА. Интересно, но сложно.
 * [Design of Computer Programs](https://www.udacity.com/course/design-of-computer-programs--cs212) Создается некое подобие ИИ для игры в слова, преподаватель очень интересно использует Python. Сложно, но интересно.
 * [Scalable Apps in Python](https://www.udacity.com/course/developing-scalable-apps-in-python--ud858) Больше похоже на рекламу Google App Engine. Один из преподавателей - жуткий Петросян.
-
