@@ -62,7 +62,7 @@
 ### Курсы на Udacity, использующие Python.
 Обращай внимание на уровни сложности.
 * [Intro to Computer Science](https://www.udacity.com/course/intro-to-computer-science--cs101) Пишем веб-краулер.
-* [Web Development](https://www.udacity.com/course/web-development--cs253) Вроде используется Flask и Google App Engine(нужно уточнить). В процессе создается своя википедия.
+* [Web Development](https://www.udacity.com/course/web-development--cs253) Вроде используется ~~Flask~~ web2py и Google App Engine(нужно уточнить). В процессе создается своя википедия.
 * [Programming Languages](https://www.udacity.com/course/programming-languages--cs262) Пишем лексический анализатор HTML и JS. Удивительно легко описываюстя КДА. Интересно, но сложно.
 * [Design of Computer Programs](https://www.udacity.com/course/design-of-computer-programs--cs212) Создается некое подобие ИИ для игры в слова, преподаватель очень интересно использует Python. Сложно, но интересно.
 * [Scalable Apps in Python](https://www.udacity.com/course/developing-scalable-apps-in-python--ud858) Больше похоже на рекламу Google App Engine. Один из преподавателей - жуткий Петросян.
