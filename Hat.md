@@ -66,3 +66,7 @@
 * [Programming Languages](https://www.udacity.com/course/programming-languages--cs262) Пишем лексический анализатор HTML и JS. Удивительно легко описываюстя КДА. Интересно, но сложно.
 * [Design of Computer Programs](https://www.udacity.com/course/design-of-computer-programs--cs212) Создается некое подобие ИИ для игры в слова, преподаватель очень интересно использует Python. Сложно, но интересно.
 * [Scalable Apps in Python](https://www.udacity.com/course/developing-scalable-apps-in-python--ud858) Больше похоже на рекламу Google App Engine. Один из преподавателей - жуткий Петросян.
+
+### Задачки
+* [CheckiO](https://www.checkio.org) - Геймефицированное обучение и практика программирования на Python
+* [Project Euler](https://www.checkio.org) - Проект "Эйлер" — это набор интригующих задач по математике и программированию, для решения которых, однако, недостаточно одной только математической интуиции. Разумеется, математика поможет прийти к красивому и элегантному решению, но для успешного решения большинства задач без навыков программирования не обойтись.
