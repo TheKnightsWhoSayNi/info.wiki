@@ -40,6 +40,7 @@
 
 ### Классные библиотеки:
 * http://kivy.org - библиотека для разработки NUI под Android, Linux, Windows, MAC (и теоретически на IOS) на Python.
+* https://github.com/vinta/awesome-python - мегаподборка классных библиотек
 
 ### Видео:
 * https://www.youtube.com/playlist?list=PLpTASIMYgCp8supkEmnnrYa5xi9g91ZPI – введение в джангу. Хотя если прошел официальный туториал то начало покажется затянутым и скучным.
