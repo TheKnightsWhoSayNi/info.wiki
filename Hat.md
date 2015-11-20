@@ -39,10 +39,16 @@
 * https://www.reddit.com/r/learnpython - сам раздел.
 * Плюс как альтернатива СПИЦИАЛИСТУ - http://nnm-club.me/forum/viewtopic.php?t=859590
 * http://rutracker.org/forum/viewtopic.php?t=4821521 - видео по алгоритмам от O'Reilly.
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/ - самые последние версии библиотек
+
+### Фреймворки:
+* https://riverbankcomputing.com/software/pyqt/intro - если хочется тыкать кнопочки и рисовать окошечки под ВИНДУЗ (и не только).
+* http://kivy.org - фреймворк для разработки NUI под Android, Linux, Windows, MAC (и теоретически на IOS) на Python.
+* https://bitbucket.org/pyglet/pyglet/wiki/Home - более живой и актуальный фреймворк для игр, чем pygame.
 
 ### Классные библиотеки:
-* http://kivy.org - библиотека для разработки NUI под Android, Linux, Windows, MAC (и теоретически на IOS) на Python.
 * https://github.com/vinta/awesome-python - мега-подборка классных библиотек.
+* http://www.pygame.org/download.shtml - pyGame. Библиотека для разработки игор. Последняя версия лежит на www.lfd.uci.edu, смотри выше.
 
 ### Видео:
 * https://www.youtube.com/playlist?list=PLpTASIMYgCp8supkEmnnrYa5xi9g91ZPI – введение в джангу. Хотя если прошел официальный туториал то начало покажется затянутым и скучным.
