@@ -23,27 +23,26 @@
 * Марк Лутц — Изучаем Python, 4-е издание.
 * Марк Саммерфилд — Программирование на Python 3. Подробное руководство.
 * Марк Лутц — Программирование на Python.
-* Майкл Доусон — Программируем на Python, 3-е издание 
+* Майкл Доусон — Программируем на Python, 3-е издание.
 
 ### Книги на английском:
 * http://pymbook.readthedocs.org/en/py3/
 * http://learnpythonthehardway.org/book/
 * http://www.diveinto.org/python3/
 
-
 ### Полезные ссылки:
-* http://pythondigest.ru/ - новости и так далее. Можно подписаться на их твитер.
-* http://pycoders.com/ - еще новости
+* http://pythondigest.ru/ - новости и так далее. Можно подписаться на их твиттер.
+* http://pycoders.com/ - еще новости.
 * http://habrahabr.ru/post/205944/ - полезные материалы для начального уровня.
 * http://pythonanywhere.com/ - бесплатный и простой хостинг для джанги, например.
-* http://www.reddit.com/r/learnpython/wiki/index - тут много полезных ссылок для знающих английский
-* https://www.reddit.com/r/learnpython - сам раздел
+* http://www.reddit.com/r/learnpython/wiki/index - тут много полезных ссылок для знающих английский.
+* https://www.reddit.com/r/learnpython - сам раздел.
 * Плюс как альтернатива СПИЦИАЛИСТУ - http://nnm-club.me/forum/viewtopic.php?t=859590
-* http://rutracker.org/forum/viewtopic.php?t=4821521 - видео по алгоритмам от O'Reilly
+* http://rutracker.org/forum/viewtopic.php?t=4821521 - видео по алгоритмам от O'Reilly.
 
 ### Классные библиотеки:
 * http://kivy.org - библиотека для разработки NUI под Android, Linux, Windows, MAC (и теоретически на IOS) на Python.
-* https://github.com/vinta/awesome-python - мегаподборка классных библиотек
+* https://github.com/vinta/awesome-python - мега-подборка классных библиотек.
 
 ### Видео:
 * https://www.youtube.com/playlist?list=PLpTASIMYgCp8supkEmnnrYa5xi9g91ZPI – введение в джангу. Хотя если прошел официальный туториал то начало покажется затянутым и скучным.
@@ -74,3 +73,4 @@
 ### Задачки
 * [CheckiO](https://www.checkio.org) - Геймефицированное обучение и практика программирования на Python
 * [Project Euler](https://www.checkio.org) - Проект "Эйлер" — это набор интригующих задач по математике и программированию, для решения которых, однако, недостаточно одной только математической интуиции. Разумеется, математика поможет прийти к красивому и элегантному решению, но для успешного решения большинства задач без навыков программирования не обойтись.
+* [CodeWars](https://www.codewars.com) - Учимся программировать на практике, решаем задачки, написанные такими же изучающими. Интересная система уровней, процесс обучения выглядит как прокачка в игре. Поддерживает не только Python, но и много других языков.
