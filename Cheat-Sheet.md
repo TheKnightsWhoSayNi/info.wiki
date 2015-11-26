@@ -1,5 +1,9 @@
 # General
 * [Visual Git Guide](http://marklodato.github.io/visual-git-guide/index-en.html)
+* [Bash #1](http://mywiki.wooledge.org/BashPitfalls)
+* [Bash #2](http://wiki.bash-hackers.org/doku.php)
+* [SQL не знаю что](http://use-the-index-luke.com/)
+* [DRF Generator](https://github.com/Brobin/drf-generators)
 
 # Python
 * [Python Cheet Sheet #1](http://overapi.com/python/)
