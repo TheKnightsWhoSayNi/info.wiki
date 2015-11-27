@@ -1,30 +1,12 @@
-# Временная херня. Ведутся работы по облагораживанию.
 
-
-https://github.com/Brobin/drf-generators - кода для rest framework
-http://mywiki.wooledge.org/BashPitfalls
-http://wiki.bash-hackers.org/doku.php
-http://use-the-index-luke.com/ - sql indexing tutorial
-http://postgresql.leopard.in.ua/ - справочное пособие по настройке и масштабированию PostgreSQL. 
-https://pymotw.com/2/contents.html - лучшие доки по стандартной библиотеке
-https://pymotw.com/3
-https://github.com/kennethreitz/python-guide
-https://github.com/realpython/discover-flask
-http://www.effectivedjango.com/
-http://twoscoopspress.com/pages/django-tutorials
-https://realpython.com/blog/python/primer-on-jinja-templating/
-http://krondo.com/?page_id=1327 - по twised
-http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world
-
-ну и
-https://github.com/vinta/awesome-python
-https://gitlab.com/rosarior/awesome-django
-
-Вот ещё - на https://www.reddit.com/r/Python/ справа есть ссылки на всякие онлайн книжки, доски поиска работы, 
-
-https://www.reddit.com/r/learnpython/wiki/index
-https://www.reddit.com/r/learnpython/wiki/faq
-
-Вроде можно было хитро закоментить функции, а может и классы, так, чтобы при, вроде бы наводе на них мышкой в основной программе этот самый комент появлялся. Ну, чтоб понять что это за хуйня вообще.
-Как это делать в петоне?. Или чтото похожее по смыслу 
-https://en.wikipedia.org/wiki/Docstring#Python 
+***
+1. [Туториалы, Обучающие видео, Онлайн Курсы](https://github.com/TheKnightsWhoSayNi/info/wiki/Tutorials)
+2. [Обучающая литература и документация](https://github.com/TheKnightsWhoSayNi/info/wiki/Books)
+3. [Полезные библиотеки и репозитории.](https://github.com/TheKnightsWhoSayNi/info/wiki/Good-Packages)
+4. [Ответы Антуана.](https://github.com/TheKnightsWhoSayNi/info/wiki/%D0%9E%D1%82%D0%B2%D0%B5%D1%82%D1%8B-%D0%90%D0%BD%D1%82%D1%83%D0%B0%D0%BD%D0%B0.)
+5. [Шапка Треда](https://github.com/TheKnightsWhoSayNi/info/wiki/Hat)
+6. [Всякие таблицы с подсказками и напоминалки](https://github.com/TheKnightsWhoSayNi/info/wiki/Cheat-Sheet)
+7. [Задачи](https://github.com/TheKnightsWhoSayNi/info/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%BA%D0%B8)
+8. [Прочая Хрень](https://github.com/TheKnightsWhoSayNi/info/wiki/%D0%9F%D1%80%D0%BE%D1%87%D0%B0%D1%8F-%D1%85%D1%80%D0%B5%D0%BD%D1%8C)
+9. [Йоба Гайд к успеху( Находится в разработке)](https://github.com/TheKnightsWhoSayNi/info/wiki/Yoba-guide-k-yspexy)
+***
