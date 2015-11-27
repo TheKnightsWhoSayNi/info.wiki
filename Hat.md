@@ -30,6 +30,8 @@
 * http://rutracker.org/forum/viewtopic.php?t=4821521 - видео по алгоритмам от O'Reilly.
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/ - самые последние версии библиотек
 
+# Навигация
+
 ***
 1. [Туториалы, Обучающие видео, Онлайн Курсы](https://github.com/TheKnightsWhoSayNi/info/wiki/Tutorials)
 2. [Обучающая литература и документация](https://github.com/TheKnightsWhoSayNi/info/wiki/Books)
