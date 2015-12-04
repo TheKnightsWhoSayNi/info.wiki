@@ -4,6 +4,8 @@
 * [Bash #2](http://wiki.bash-hackers.org/doku.php)
 * [SQL не знаю что](http://use-the-index-luke.com/)
 * [DRF Generator](https://github.com/Brobin/drf-generators)
+* [Regular Expression Checker #1](http://pythex.org/)
+* [Regular Expression Checker #2](http://www.rubular.com/)
 
 # Python
 * [Python Cheet Sheet #1](http://overapi.com/python/)
