@@ -7,6 +7,10 @@
 * [Документация по стандартной библиотеке 2.7](https://pymotw.com/2/contents.html)
 * [Документация по стандартной библиотеке 3](https://pymotw.com/3)
 
+### Лёгкие книги
+* [“Укус Питона” – “A Byte of Python”](http://wombat.org.ua/AByteOfPython/) - Ультрагоднота. Эта книга используется даже в НАСА!
+* [“Think Python: How to Think Like a Computer Scientist”](http://forum.ubuntu.ru/index.php?topic=218329.0) - Ультрагоднота. Эта книга научить думать Вас как программист! 
+
 ### Книги на русском:
 * Марк Лутц — Изучаем Python, 4-е издание.
 * Марк Саммерфилд — Программирование на Python 3. Подробное руководство.
