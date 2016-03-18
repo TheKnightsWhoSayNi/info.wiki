@@ -11,6 +11,7 @@
 * [Python Cheet Sheet #1](http://overapi.com/python/)
 * [Python Cheet Sheet Anon Edition](http://www.cheatography.com/runnko/cheat-sheets/python/)
 * [Python 3 Cheet Sheet #2](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
+* [Python 3 in one picture](https://drive.google.com/file/d/0B5xulK7kDKO0ZFBpNXNXUkVLZE0/view)
 * ![](http://2ch.hk/pr/thumb/589343/14489620171660s.jpg)
 
 # Django
