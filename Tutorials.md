@@ -9,7 +9,7 @@
 * [Hitchhiker's Guide to Python](https://github.com/kennethreitz/python-guide)
 
 # Flask
-* **NEW **[Explore Flask](https://exploreflask.com/en/latest/)
+* **NEW** [Explore Flask](https://exploreflask.com/en/latest/) 
 * [Discover Flask](https://github.com/realpython/discover-flask)
 * [Flask Tutorial #1](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 
