@@ -10,7 +10,7 @@
 
 # Flask
 * **NEW** [Explore Flask](https://exploreflask.com/en/latest/) 
-* [Discover Flask](https://github.com/realpython/discover-flask)
+* [Discover Flask](https://github.com/realpython/discover-flask) - [СКАЧАТЬ(подарок для братишек)](https://app.simplegoods.co/i/IQCZADOY/JQGGPHUSZXCAPSSM)
 * [Flask Tutorial #1](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 
 # Django
