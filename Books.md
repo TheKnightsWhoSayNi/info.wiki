@@ -13,7 +13,7 @@
 * [“Укус Питона” – “A Byte of Python”](http://wombat.org.ua/AByteOfPython/) - Ультрагоднота. Эта книга используется даже в НАСА!
 * [“Think Python: How to Think Like a Computer Scientist”](http://forum.ubuntu.ru/index.php?topic=218329.0) - Ультрагоднота. Эта книга научить думать Вас как программист! 
 * [“Intermediate Python”](https://lancelote.gitbooks.io/intermediate-python/content/) - Читать после A byte of Python или Think Python
-
+* ["Python Cookbook"](https://github.com/borisuvarov/python-cookbook-ru) - Читать после всего, что выше
 
 ### Книги на английском:
 * http://pymbook.readthedocs.org/en/py3/
